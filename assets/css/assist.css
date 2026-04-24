@@ -1,0 +1,33 @@
+.btn-g-out {
+  color: var(--green-color);
+  background-color: transparent;
+}
+.btn-g {
+  background-color: var(--green-color);
+  color: white;
+  border-radius: 5px;
+  padding: 13.2px 33.414px;
+  font-size: 16px;
+}
+.btn-g:hover {
+  background-color: transparent;
+  border: 1px solid var(--green-dark-color);
+  color: var(--green-dark-color);
+}
+.h-title {
+  color: var(--black-color);
+  padding: 6px 0;
+  font-weight: 600;
+}
+.desc {
+  color: #bfc0c1;
+  font-size: 14px;
+  letter-spacing: 1.2px;
+}
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url(../font-family-inter/Inter_18pt-Regular.ttf);
+}
+body {
+  font-family: "Inter", sans-serif;
+}
